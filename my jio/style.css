@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 5%;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logo img {
+  width: 60px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.profile img {
+  width: 30px;
+  border-radius: 50%;
+}
+
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #0b0137, #12004b);
+  color: #fff;
+  padding: 50px 8%;
+}
+
+
+
+.btn {
+  background: #0078b3;
+  border: none;
+  color: #fff;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.hero-content{
+   text-align: center;
+   padding: 40px 0; 
+   margin-left: 20%;
+
+}
+
+.recharge {
+  text-align: center;
+  padding: 60px 8%;
+}
+
+.recharge h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.recharge-box {
+  background: #f5f7fa;
+  border-radius: 20px;
+  padding: 20px;
+  display: inline-block;
+  width: 100%;
+  max-width: 600px;
+}
+
+.toggle {
+  display: flex;
+  justify-content: center;
+  background: #e0e3ea;
+  border-radius: 30px;
+  margin-bottom: 20px;
+}
+
+.toggle button {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 10px 0;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.toggle .active {
+  background: #005eff;
+  color: #fff;
+}
+
+.input-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.input-group input {
+  padding: 12px;
+  border-radius: 30px;
+  border: 1px solid #ccc;
+  width: 70%;
+  font-size: 15px;
+}
+
+.proceed {
+  background: #005eff;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 25px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.icons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.icon-item {
+  text-align: center;
+}
+
+.icon-item img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+
+@media (max-width: 768px) {
+  .hero {
+    text-align: center;
+  }
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+  .nav-links {
+    display: none;
+  }
+}

@@ -1,0 +1,107 @@
+
+.support-hero {
+  background: url('https://res.cloudinary.com/dcmio3bme/image/upload/v1761398633/Screenshot_2025-10-25_185346_i0bynq.png') center/cover no-repeat;
+  text-align: center;
+  padding: 120px 20px;
+  color: white;
+  background-color: #0a0a2a;
+}
+
+.support-hero h1 {
+  font-size: 2.8em;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.search-bar {
+  display: inline-flex;
+  align-items: center;
+  background: white;
+  border-radius: 50px;
+  padding: 8px 15px;
+  width: 50%;
+  min-width: 300px;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 10px;
+  border-radius: 50px;
+  font-size: 16px;
+}
+
+.search-bar button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #333;
+}
+
+.support-shortcuts {
+  text-align: center;
+  padding: 80px 40px;
+  background: #fff;
+}
+
+.support-shortcuts h2 {
+  font-size: 2.4em;
+  font-weight: bold;
+}
+
+.support-shortcuts p {
+  color: #777;
+  margin-top: 10px;
+}
+
+.shortcut-icons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 60px;
+  margin-top: 60px;
+}
+
+.shortcut-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.shortcut-item img {
+  width: 65px;
+  height: 65px;
+  background: #f2f6ff;
+  padding: 15px;
+  border-radius: 50%;
+}
+
+.shortcut-item p {
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.btn-outline {
+  border: 2px solid #005eff;
+  background: transparent;
+  color: #005eff;
+  padding: 12px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 50px;
+}
+
+.btn-outline:hover {
+  background: #005eff;
+  color: white;
+}
+.nav-links{
+    
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}

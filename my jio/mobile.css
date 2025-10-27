@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #111;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 40px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: #007bff;
+  border-bottom: 2px solid #007bff;
+}
+
+
+.hero {
+  text-align: left;
+  padding: 60px 80px;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  font-weight: bold;
+}
+
+.hero p {
+  margin-top: 15px;
+  color: #555;
+  line-height: 1.6;
+  max-width: 700px;
+}
+
+.hero img {
+  margin-top: 30px;
+  width: 100%;
+  border-radius: 12px;
+}
+
+
+.recharge-offer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f3f7ff;
+  padding: 60px 80px;
+  flex-wrap: wrap;
+}
+
+.offer-text {
+  max-width: 500px;
+}
+
+.offer-text h2 {
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+.btn {
+  background-color: #005eff;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  background-color: #0041b9;
+}
+
+.offer-image img {
+  width: 1000px;
+  border-radius: 12px;
+  
+}
+
+
+.recharge-box {
+  text-align: center;
+  padding: 70px 40px;
+  background: #fff;
+}
+
+.recharge-box h2 {
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.recharge-input {
+  margin-top: 20px;
+}
+
+.recharge-input input {
+  padding: 10px 15px;
+  width: 240px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.recharge-input .btn {
+  margin-left: 10px;
+  padding: 10px 20px;
+}
+
+.quick-links {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.icon-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon-box img {
+  width: 45px;
+  height: 45px;
+}
+
+.icon-box p {
+  font-size: 14px;
+  color: #333;
+}
+
+
+footer {
+  text-align: center;
+  background: #f8f8f8;
+  padding: 20px;
+  font-size: 14px;
+  color: #666;
+}
